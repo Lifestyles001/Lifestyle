@@ -1,6 +1,6 @@
 // Paste your Google Sheet link inside the quotes (Share -> Anyone with the link -> Viewer).
 // If left empty, the website reads products.xlsx from the same folder.
-const SHEET_LINK = 'https://docs.google.com/spreadsheets/d/1f0V1Zef9-V0zS3kamFAqbz21o8eZzrHh9qt2tKVBG18/edit';
+const SHEET_LINK = 'https://docs.google.com/spreadsheets/d/1Xky-DWZ3phPUPX-uw-yxEe-4ECUVE_DYoUE5fwSAjLs/edit?usp=drivesdk';
 const EXCEL_FILE = 'products.xlsx';
 // Paste your Google Apps Script web app link (the /exec link) here to reduce stock automatically when an order is placed.
 const ORDER_API = 'https://script.google.com/macros/s/AKfycbz0HHRApLn3glsLGc90yoaG5nyUliZn5s3-tTUepxRNBvKysOdsXLoNEoJsS-u1KAl91A/exec;
