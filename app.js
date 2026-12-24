@@ -3,7 +3,7 @@
 const SHEET_LINK = 'https://docs.google.com/spreadsheets/d/1f0V1Zef9-V0zS3kamFAqbz21o8eZzrHh9qt2tKVBG18/edit';
 const EXCEL_FILE = 'products.xlsx';
 // Paste your Google Apps Script web app link (the /exec link) here to reduce stock automatically when an order is placed.
-const ORDER_API = 'https://script.google.com/macros/s/AKfycbzvvm0cQBD_vcLgyTWXcVywjo1619YciEY1reLRuV27zGdCT6hGh1nsHjeG4LMvf16HSg/exec';
+const ORDER_API = 'https://script.google.com/macros/s/AKfycbz0HHRApLn3glsLGc90yoaG5nyUliZn5s3-tTUepxRNBvKysOdsXLoNEoJsS-u1KAl91A/exec;
 const fixImg = u => { u = String(u||'').trim(); const m = u.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:export=\w+&)?id=)([\w-]+)/); return m ? 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w1200' : u; };
 let S = {}, P = [], B = [], cat = 'All', cur = 0, timer, order = null;
 const $ = id => document.getElementById(id);
