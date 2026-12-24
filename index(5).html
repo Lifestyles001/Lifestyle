@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- build-7 order-form-fixed -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch Store</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+<header class="glass">
+  <div class="logo" id="store">Watch Store</div>
+  <input class="search" id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Search watch, brand, ID...">
+  <nav><a href="#top" onclick="setCat('All')">Home</a><a href="#about">About Us</a><a href="#" onclick="openH();return false">Order Help</a></nav>
+</header>
+
+<main id="top">
+  <div class="dnote" id="dnote"></div>
+  <div class="banner" id="banner" hidden>
+    <div id="slides"></div>
+    <div class="dots" id="dots"></div>
+  </div>
+  <button class="backbtn" id="backList" hidden onclick="resetAll()">← Back</button>
+  <div class="cats" id="cats"></div>
+  <div class="grid" id="grid"></div>
+  <section class="about glass" id="about"><h2>About Us</h2><p id="aboutTxt"></p></section>
+</main>
+
+<footer class="glass">
+  <div class="soc" id="soc"></div>
+  <div class="tag" id="foot"></div>
+</footer>
+
+<div class="ov" id="ov"><div class="modal" id="modal"></div></div>
+
+<script src="app.js?v=3"></script>
+</body>
+</html>
